@@ -7,4 +7,4 @@ A few things stuck out to me:
 - The book mentioned in a side note, that each package in a system should depend on packages that are more and more stable. I.e. if the UI package is constantly changing, then ideally the lower level service packages that  the UI package depends on should be more stable. If it was the other way around, then those instability would cause changes that could ripple through large portions of the system.
 - The Power of Three - indicates that there should be close collaboration between three roles. The developer, the tester, and a product/business/onsite customer. 
 - Smoke tests are executed BEFORE more rigorous tests. The analogy is like running smoke through a set of pipes to see if there are any leaks or blockages. Once you verify that at least smoke runs through it, then you can run more rigorous tests. 
-- The book used examples from Cucumber, and FitNesse in it's examples as tools that can be used to automate acceptance testing, even at the UI layer. 
+- The book used examples from Cucumber, and FitNesse in it's examples as tools that can be used to automate acceptance testing, even at the UI layer (Selenium). 

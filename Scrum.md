@@ -23,5 +23,5 @@ prioritized - most important highest priority items get implemented first
 - Each sprint should be release quality, but it may take a number of springs before enough functionality is in the system to add enough business value to actually release it to customers.
 - There is no rule in scrum that mandates how long a project can last, but it is common for agile projects to take no longer than three to six months. 
 - A product back log should not be a wish list of all the features that could every be added to the system. Features like that should actually get REMOVED from the product backlog so that it doesn't clutter it up. They can be re-added at a latter point in time if it's still relevant and the priority is high enough. 
-
+- If implementing a scrum project, get a coach. They can train the team and make sure everyones on the same page. I've personally seen this to be very effective. 
 

@@ -12,5 +12,7 @@ Besides creating a self flying RC helicopter, I have many other goals for this p
 
 I've included notes on things that I've been reading and learning:
 [ATDD]
-[UAV]
+[UAV Systems]
 [GitHub]
+[Scrum]
+

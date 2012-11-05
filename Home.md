@@ -11,7 +11,7 @@ Besides creating a self flying RC helicopter, I have many other goals for this p
 - learning about how to work with hardware sensors, sensor integration, and sensor data integration
 
 I've included notes on things that I've been reading and learning:
-[[ATDD](ATDD)]
+(ATDD)
 [UAV Systems]
 [GitHub]
 [Scrum]

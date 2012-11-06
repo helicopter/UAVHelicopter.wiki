@@ -25,3 +25,5 @@ prioritized - most important highest priority items get implemented first
 - A product back log should not be a wish list of all the features that could every be added to the system. Features like that should actually get REMOVED from the product backlog so that it doesn't clutter it up. They can be re-added at a latter point in time if it's still relevant and the priority is high enough. 
 - If implementing a scrum project, get a coach. They can train the team and make sure everyones on the same page. I've personally seen this to be very effective. 
 
+(outside of the book)
+- Spike - a spike is a task to research a particular story to gain enough information about the story to be able to come up with an estimate for the story. Only enough effort is put into the research to be able to come up with an estimate for the story. Therefore, the spike is associated with the story, and prioritized first so that people can learn enough about what it takes to implement the story to be able to come up with an accurate estimate. 

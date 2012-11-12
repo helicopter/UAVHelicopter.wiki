@@ -8,7 +8,7 @@ Besides creating a self flying RC helicopter, I have many other goals for this p
 - learning about real time software architecture
 - learning about UAV system design
 - learning about the mathematics and engineering principles that go into UAV helicopters
-- learning about how to work with hardware sensors, sensor integration, and sensor data integration
+- learning about how to work with hardware sensors, sensor integration at a low level (drivers), and sensor data integration
 
 I've included notes on things that I've been reading and learning:
 [ATDD](https://github.com/helicopter/UAVHelicopter/wiki/ATDD)

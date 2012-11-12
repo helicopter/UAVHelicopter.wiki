@@ -9,3 +9,10 @@ The high-performance, low-power Atmel 8-bit AVR RISC-based microcontroller combi
 - Note on RISC - Reduced Instruction Set Computing
 http://en.wikipedia.org/wiki/RISC
 the general concept is that of a system that uses a small, highly-optimized set of instructions, rather than a more specialized set of instructions often found in other types of architectures.
+
+
+- Note on C Rating for batteries:
+http://www.commonsenserc.com/page.php?page=c_ratings_explained.html
+C in C Rating stands for capacity. To break it down to its simplest terms, the C rating is the maximum safe continuous discharge rate of a pack. If you see 10C on your battery, it means it can be discharged at 10 times that pack's capacity. Capacity refers to the milliamp-hour rating of the battery, which will be listed as a number followed by mAh (2000mAh, for example).
+
+Here's the easy way to find your battery's discharge rate just multiply the number from the C rating by the pack's capacity. Keep in mind that 1000 milliamps equals one amp. Here's an example, using an 11.1V 2000mAh 10C

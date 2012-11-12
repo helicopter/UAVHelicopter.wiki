@@ -1,0 +1,3 @@
+- IDE: Atmel Studio 6
+http://www.atmel.com/microsite/atmel_studio6/
+Rationale: The CPU is an ATMEGA2560 AVR processor, and even though the autopilot was designed to support Arduino, I don't want to use Arduino. I want the challenge of programming this application directly in C/C++ and I don't want to use the 'wire' language which the Arduino IDE uses. I also don't want to take advantage of the Arduino libraries because I want to write my own as part of the learning experience. Therefore, I found out that I can use Studio 6 (which is based on Visual Studio which I'm already familiar with) and program the AVR processor directly. 

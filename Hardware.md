@@ -20,3 +20,4 @@ Here's the easy way to find your battery's discharge rate just multiply the numb
 
 - Note on brushed vs. brushless motors:
 brushless motors give you less inertia since there's less moving mass, they have higher speed range, and better temperature dissipation.
+http://www.dynetic.com/brushless%20vs%20brushed.htm

@@ -16,3 +16,7 @@ http://www.commonsenserc.com/page.php?page=c_ratings_explained.html
 C in C Rating stands for capacity. To break it down to its simplest terms, the C rating is the maximum safe continuous discharge rate of a pack. If you see 10C on your battery, it means it can be discharged at 10 times that pack's capacity. Capacity refers to the milliamp-hour rating of the battery, which will be listed as a number followed by mAh (2000mAh, for example).
 
 Here's the easy way to find your battery's discharge rate just multiply the number from the C rating by the pack's capacity. Keep in mind that 1000 milliamps equals one amp. Here's an example, using an 11.1V 2000mAh 10C
+
+
+- Note on brushed vs. brushless motors:
+brushless motors give you less inertia since there's less moving mass, they have higher speed range, and better temperature dissipation.

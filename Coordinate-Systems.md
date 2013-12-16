@@ -17,7 +17,18 @@ Geodetic/geocentric systems are a way of describing a physical point on the eart
 
 A set of geodetic coordinates differs from geocentric coordinates because geodetic coords are determines by taking a 90 degree angle from the equator, and intersecting that with the earth's ellipsoid, and then taking a 90 degree (normal) angle where that line and the ellipsoid intersects and drawing the line back to the equator. A geocentric coordinate takes a 90 degree line at the equator, and then where that line intersects the earths ellipsoid, forms a triangle by drawing a line from that intersection point, to the center of the earth.
 
+Latitude: -90 to 90
+Longitude 0 - 360 (prime meridian = 0) positive east of the prime meridian
+
+The patterns formed by the lat and long lines are called the graticule.
+
 http://en.wikipedia.org/wiki/Geodetic_datum
+
+
+Earth Centered Earth Fixed (ECEF):
+Earth centered earth fixed cartesian coordinates are represented by x,y,z coordinates where Z is point out of the north pole, X is on the prime meridian, and Y is pointing out of the indian ocean by the right hand rule. The origin of these axes is the center of the earth, at the earths center of mass (called the Barycenter).
+
+The official geodesy system used by the DoD is the World Geodetic System 84 (WGS84). It is so finely precision-ed that models of the tectonic plate movement had to be incorporated.
 
 
 define ecef and other coord systems

@@ -31,6 +31,12 @@ Earth centered earth fixed cartesian coordinates are represented by x,y,z coordi
 The official geodesy system used by the DoD is the World Geodetic System 84 (WGS84). It is so finely precision-ed that models of the tectonic plate movement had to be incorporated.
 
 
+
+Conversion from Lat/Long to XYZ:
+In order to convert from lat/long curvilinear format, to Cartesian coordinates:
+1. record the lat/long of the position of the helicopter on startup. This will act as a reference point which will be used to calculate the x,y,z positions.
+2.
+
 define ecef and other coord systems
 
 

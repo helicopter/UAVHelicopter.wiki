@@ -57,7 +57,7 @@ It's Origin is at the center of gravity of the vehicle. X axis points out the no
 To convert from lat/long to a format that is usable by the helicopter algorithms, the system must convert from geodedic lat/long to local North East Down (NED).
 In order to convert from lat/long curvilinear format, to Cartesian coordinates:
 1. record the lat/long of the position of the helicopter on startup. This will act as a reference point which will be used to calculate the x,y,z positions.
-2. Using the geodedic initial coordinates, calculate the rotation matrix which will be used to go from ECEF to NED.
+2.  Using the geodedic initial coordinates, calculate the rotation matrix which will be used to go from ECEF to NED.
 3. Convert the initial position to ECEF
 4. After a new reading is read, convert that reading to ECEF.
 5. Subtract the new ECEF reading from the initial ECEF reading to get the current relative position in ECEF

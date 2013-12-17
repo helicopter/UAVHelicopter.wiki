@@ -18,7 +18,7 @@ Geodetic/geocentric systems are a way of describing a physical point on the eart
 A set of geodetic coordinates differs from geocentric coordinates because geodetic coords are determines by taking a 90 degree angle from the equator, and intersecting that with the earth's ellipsoid, and then taking a 90 degree (normal) angle where that line and the ellipsoid intersects and drawing the line back to the equator. A geocentric coordinate takes a 90 degree line at the equator, and then where that line intersects the earths ellipsoid, forms a triangle by drawing a line from that intersection point, to the center of the earth.
 
 Latitude: -90 to 90
-Longitude 0 - 360 (prime meridian = 0) positive east of the prime meridian
+Longitude -180 to 180 (prime meridian = 0) positive east of the prime meridian
 
 The patterns formed by the lat and long lines are called the graticule.
 
@@ -33,9 +33,14 @@ The official geodesy system used by the DoD is the World Geodetic System 84 (WGS
 
 
 Conversion from Lat/Long to XYZ:
+To convert from lat/long to a format that is usable by the helicopter algorithms, the system must convert from geodedic lat/long to local North East Down (NED).
 In order to convert from lat/long curvilinear format, to Cartesian coordinates:
 1. record the lat/long of the position of the helicopter on startup. This will act as a reference point which will be used to calculate the x,y,z positions.
-2.
+2. Using the geodedic initial coordinates, calculate the rotation matrix which will be used to go from ECEF to NED.
+3. Convert the initial position to ECEF
+4. After a new reading is read, convert that reading to ECEF.
+5. Subtract the new ECEF reading from the initial ECEF reading to get the current relative position in ECEF
+6. Multiply the current relative position by the transformation matrix calculated above.
 
 define ecef and other coord systems
 

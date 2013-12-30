@@ -29,6 +29,9 @@ The whole number because the degrees, then take the decimal value and multiply b
 The whole number of that becomes the minutes, then take the decimal, and multiply by 60.
 What's left is the seconds which can remain as a decimal.
 
+Here is a link on the accuracy of lat long decimal points.
+http://en.wikipedia.org/wiki/Decimal_degrees#Accuracy
+
 ## Earth Centered Earth Fixed (ECEF):
 Earth centered earth fixed cartesian coordinates are represented by x,y,z coordinates where Z is point out of the north pole, X is on the prime meridian, and Y is pointing out of the indian ocean by the right hand rule. The origin of these axes is the center of the earth, at the earths center of mass (called the Barycenter).
 

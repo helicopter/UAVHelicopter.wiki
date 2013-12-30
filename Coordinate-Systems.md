@@ -24,6 +24,10 @@ The patterns formed by the lat and long lines are called the graticule.
 
 http://en.wikipedia.org/wiki/Geodetic_datum
 
+Here is a resource on converting lat/long decimal format, to degrees minutes seconds: http://geography.about.com/library/howto/htdegrees.htm
+The whole number because the degrees, then take the decimal value and multiply by 60.
+The whole number of that becomes the minutes, then take the decimal, and multiply by 60.
+What's left is the seconds which can remain as a decimal.
 
 ## Earth Centered Earth Fixed (ECEF):
 Earth centered earth fixed cartesian coordinates are represented by x,y,z coordinates where Z is point out of the north pole, X is on the prime meridian, and Y is pointing out of the indian ocean by the right hand rule. The origin of these axes is the center of the earth, at the earths center of mass (called the Barycenter).

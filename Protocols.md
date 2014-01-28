@@ -1,4 +1,4 @@
-# X-Plane 10 
+## X-Plane 10 
 See http://www.nuclearprojects.com/xplane/xplaneref.html for structure format for sending data to xplane.
 Each message to send to xplane consists of a header
 and multiple data input structures. Each data input structure consists of
@@ -10,6 +10,19 @@ E.g. Message ID 6 is associated with the Pitch Collective message.
 The ID of the various messages can be found in xplane if you
 click 'Settings->Data Input & output'. The values on the far left side represents
 the message ID for that message. I.e. message id 39 is the Prop Pitch message.
+See the SimulatorByteFormatIntegration.xlsx document for an example message that is can be received from xplane. 
 
-# SPI
-SPI stands for 
+## SPI
+See page 195 of avr2560 datasheet.
+From: http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus
+The Serial Peripheral Interface bus or SPI bus is a synchronous serial data link de facto standard, named by Motorola, that operates in full duplex mode. Devices communicate in master/slave mode where the master device initiates the data frame. Multiple slave devices are allowed with individual slave select lines. Sometimes SPI is called a four-wire serial bus, contrasting with three-, two-, and one-wire serial buses. SPI is often referred to as SSI (Synchronous Serial Interface).
+
+SCLK : Serial Clock (output from master).
+MOSI : Master Output, Slave Input (output from master).
+MISO : Master Input, Slave Output (output from slave).
+SS : Slave Select (active low, output from master).
+
+Communication is initiated between the master (CPU) and the sensor by first pulling low the Slave Select (SS) pin (write to 0 to the pin, e.g. 	PORTB &= ~(1<<DDB0))
+If in master mode, the two devices uses the clock line (SCLK) to synchronize sending data between the two devices. 
+
+Data is always shifted to the other device using the Master Out Slave In line. This is because if the CPU is communicating to the device, the CPU is the master, and if the device is initiating the communication, and sending data to the CPU, then it is the master. The data that is sent out on the Master Out Slave In line is received on the Master In Slave Out line.

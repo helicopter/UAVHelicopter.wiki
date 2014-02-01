@@ -20,6 +20,8 @@ A set of geodetic coordinates differs from geocentric coordinates because geodet
 Latitude: -90 to 90
 Longitude -180 to 180 (prime meridian = 0) positive east of the prime meridian
 
+When the term 'latitude' is used without qualification, it means the Geodedic Latitude. 
+
 The patterns formed by the lat and long lines are called the graticule.
 
 http://en.wikipedia.org/wiki/Geodetic_datum

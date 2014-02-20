@@ -26,3 +26,7 @@ Communication is initiated between the master (CPU) and the sensor by first pull
 If in master mode, the two devices uses the clock line (SCLK) to synchronize sending data between the two devices. 
 
 Data is always shifted to the other device using the Master Out Slave In line. This is because if the CPU is communicating to the device, the CPU is the master, and if the device is initiating the communication, and sending data to the CPU, then it is the master. The data that is sent out on the Master Out Slave In line is received on the Master In Slave Out line.
+
+## I2C / Two Wire (TW)
+I²C (Inter-Integrated Circuit, referred to as I-squared-C, I-two-C, or IIC) is a multimaster serial single-ended computer bus invented by the Philips semiconductor division, today NXP Semiconductors, and used for attaching low-speed peripherals to a motherboard, embedded system, cellphone, or other digital electronic devices. (http://en.wikipedia.org/wiki/I%C2%B2C)
+

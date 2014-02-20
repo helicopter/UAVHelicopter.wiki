@@ -11,3 +11,6 @@ A guidance system has three major sub-sections: Inputs, Processing, and Outputs.
 http://en.wikipedia.org/wiki/Guidance_system
 
 - Navstar, or Navigation System Using Timing and Ranging. With the individual satellites being associated with the name Navstar (as with the predecessors Transit and Timation), a more fully encompassing name was used to identify the constellation of Navstar satellites, Navstar-GPS, which was later shortened simply to GPS
+
+- Oversampling (OSR) In signal processing, oversampling is the process of sampling a signal with a sampling frequency significantly higher than the Nyquist frequency. Theoretically a bandwidth-limited signal can be perfectly reconstructed if sampled at or above the Nyquist frequency. Oversampling improves resolution, reduces noise and helps avoid aliasing and phase distortion by relaxing anti-aliasing filter performance requirements.
+A signal is said to be oversampled by a factor of N if it is sampled at N times the Nyquist frequency.

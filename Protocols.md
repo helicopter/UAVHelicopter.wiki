@@ -30,3 +30,9 @@ Data is always shifted to the other device using the Master Out Slave In line. T
 ## I2C / Two Wire (TW)
 I²C (Inter-Integrated Circuit, referred to as I-squared-C, I-two-C, or IIC) is a multimaster serial single-ended computer bus invented by the Philips semiconductor division, today NXP Semiconductors, and used for attaching low-speed peripherals to a motherboard, embedded system, cellphone, or other digital electronic devices. (http://en.wikipedia.org/wiki/I%C2%B2C)
 
+
+## NEMA 
+NMEA 0183 is a combined electrical and data specification for communication between marine electronics such as echo sounder, sonars, anemometer, gyrocompass, autopilot, GPS receivers and many other types of instruments. It has been defined by, and is controlled by, the National Marine Electronics Association. 
+
+## UBX
+UBX is u-blox GPS's proprietary protocol for reading data from their GPS.

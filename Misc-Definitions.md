@@ -17,3 +17,5 @@ A signal is said to be oversampled by a factor of N if it is sampled at N times 
 
 - SBAS - Satellite Based Augmentation System
 SBAS is an augmentation technology for GPS, which calculates GPS integrity and correction data with RIMS (Ranging and Integrity Monitoring Stations) on the ground and uses geostationary satellites (GEOs) to broadcast GPS integrity and correction data to GPS users.
+
+- WAAS (Wide Area Augmentation System) for North America has been in operation since 2003. This is the SBAS system used in the United States.

@@ -1,7 +1,7 @@
 - Toolchain - In software, a toolchain is the set of programming tools that are used to create a product (typically another computer program or system of programs). The tools may be used in a chain, so that the output of each tool becomes the input for the next, but the term is used widely to refer to any set of linked development tools.
 http://en.wikipedia.org/wiki/Toolchain
 
-AHRS - Attitude and Heading Reference System 
+- AHRS - Attitude and Heading Reference System 
 http://en.wikipedia.org/wiki/Attitude_and_heading_reference_system
 
 - MARG - One abbreviation used in technology for sensor arrays used in AHRS is MARG (Magnetic, Angular Rate, and Gravity).[2]
@@ -14,3 +14,6 @@ http://en.wikipedia.org/wiki/Guidance_system
 
 - Oversampling (OSR) In signal processing, oversampling is the process of sampling a signal with a sampling frequency significantly higher than the Nyquist frequency. Theoretically a bandwidth-limited signal can be perfectly reconstructed if sampled at or above the Nyquist frequency. Oversampling improves resolution, reduces noise and helps avoid aliasing and phase distortion by relaxing anti-aliasing filter performance requirements.
 A signal is said to be oversampled by a factor of N if it is sampled at N times the Nyquist frequency.
+
+- SBAS - Satellite Based Augmentation System
+SBAS is an augmentation technology for GPS, which calculates GPS integrity and correction data with RIMS (Ranging and Integrity Monitoring Stations) on the ground and uses geostationary satellites (GEOs) to broadcast GPS integrity and correction data to GPS users.

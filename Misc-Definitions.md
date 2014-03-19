@@ -21,3 +21,7 @@ SBAS is an augmentation technology for GPS, which calculates GPS integrity and c
 - WAAS (Wide Area Augmentation System) for North America has been in operation since 2003. This is the SBAS system used in the United States.
 
 - The patterns formed by the lat and long lines are called the graticule.
+
+- Zenith
+(from wikipedia) The zenith is an imaginary point directly "above" a particular location, on the imaginary celestial sphere. "Above" means in the vertical direction opposite to the apparent gravitational force at that location. The opposite direction, i.e. the direction in which gravity pulls, is toward the nadir.
+Zenith may be used as a name which means success and power.

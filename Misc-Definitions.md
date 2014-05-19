@@ -31,3 +31,7 @@ Zenith may be used as a name which means success and power.
 - CCPM
 Cyclic Collective Pitch Mixing
 http://www.rchelicopterfun.com/ccpm.html
+
+
+- Haversine Formula
+Used for determining distances between two points on a sphere

@@ -35,3 +35,8 @@ http://www.rchelicopterfun.com/ccpm.html
 
 - Haversine Formula
 Used for determining distances between two points on a sphere
+
+
+- DFC
+Direct Flight Control. It removes an intermediate control bar between the swashplate and servos.
+http://www.rchelicopterfun.com/DFC.html

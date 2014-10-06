@@ -15,3 +15,7 @@ void fastSin(float x){
 # Fast sin/cos using Taylor Series and Remez
 
 http://lolengine.net/blog/2011/12/21/better-function-approximations
+
+# Another Sin optimization
+
+http://stackoverflow.com/questions/163365/how-do-i-make-a-c-macro-behave-like-a-function
